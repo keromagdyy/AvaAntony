@@ -7,18 +7,14 @@
 
 import SwiftUI
 
+@available(iOS 17.0, *)
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        FathersListView()
     }
 }
 
+@available(iOS 17.0, *)
 #Preview {
     ContentView()
 }
